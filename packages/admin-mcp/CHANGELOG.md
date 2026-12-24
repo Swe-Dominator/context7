@@ -1,5 +1,13 @@
 # @upstash/context7-admin-mcp
 
+## 0.1.6
+
+### Patch Changes
+
+- 2c64c49: Let `resolve_library_issue` and `ignore_library_issue` take the `revision` of the listed issue, so a decision covers exactly the reports the issue counted.
+- 2208b8e: Add `list_library_issues`, `resolve_library_issue` and `ignore_library_issue` for documentation issues in Improve.
+- 6b7f8d0: Describe the Improve tab in the server instructions and tool descriptions in place of the Gaps tab.
+
 ## 0.1.5
 
 ### Patch Changes
